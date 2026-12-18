@@ -1,0 +1,13 @@
+/task1/task1
+/task2/task2
+/task3/task3
+*.out
+*.exe
+output.csv
+
+__pycache__/
+*.pyc
+.venv/
+
+.vscode/
+~$*
